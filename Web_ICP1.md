@@ -11,7 +11,7 @@ After repository creation below is the image of the repository created in the re
 ![](https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Documentation/Image2.PNG)
 2)Cloning this to local machine with github desktop. Click on the Clone repository to find the below image and clone to local git.
 
-![](https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Documentation/Image3.PNG)
+![](https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Documentation/Image15.PNG)
 3) Creating Source and Documentation folders in the repository from local machine. 
  In the Documentaion folder, add the images.
 In the Source Folder, creating index.html file using the Webstorm IDE and Commiting the changes to remote github.
