@@ -27,9 +27,6 @@ In the Source Folder, creating index.html file using the Webstorm IDE and Commit
 ![](https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Documentation/image9.PNG)
 7)Creating an issue and describe the pull request
 ![](https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Documentation/Image10.PNG)
-8)Syncing both remote git hub repositoryand local github repository
-Local folder cloned from remote github using github desktop
-![](https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Documentation/Image13.PNG)
-Remote Github 
-![](https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Documentation/Image14.PNG)
+8)Syncing both remote git hub repository and local github repository
+
 
