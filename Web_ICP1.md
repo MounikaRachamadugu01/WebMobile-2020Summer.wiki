@@ -1,11 +1,9 @@
 Welcome to the WebMobile-2020Summer Web ICP1 wiki!
 
 
-
-
 1) Creating a Github Account and creating a repository in it. 
 
-
+![](https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/tree/master/Documentation/Image1.PNG)
 
 After repository creation below is the image of the repository created in the remote github.
 
