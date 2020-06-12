@@ -6,7 +6,25 @@
 In Webstorm IDE Created index.html page, summarized on topic of Software Development Life Cycle.
 Used header elements to highlight the headings, paragraph elements to describe more information, used ordered lists on the SDLC phases, used unordered lists on each phase task description, anchor tags to redirect to more information on SDLC, used image property to display the cycles of SDLC image and made it as a clickable image, used iframe and embedded the video to html page with including all features of play, pause etc, used span elements and footer element at the end of the page.
 
+### Code:
 
+[[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Web_ICP2/Source/Question1Part1Code.PNG]]
+
+[[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Web_ICP2/Source/Question1Part2Code.PNG]]
+
+[[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Web_ICP2/Source/Question1Part3Code.PNG]]
+
+[[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Web_ICP2/Source/Question1Part4Code.PNG]]
+
+### Output:
+
+[[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Web_ICP2/Documentation/Output1Part1.PNG]]
+
+[[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Web_ICP2/Documentation/Output1Part2.PNG]]
+
+[[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Web_ICP2/Documentation/Output1Part3.PNG]]
+
+[[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Web_ICP2/Documentation/Output1Part4.PNG]]
 
 
 ### Implementing CSS task, Adding notification icon and adding image in the corner of the page, and the recently opened tabs below the search bars of Google.
@@ -19,6 +37,18 @@ To develop recently visited pages as we see in real time google page, used image
 
 Also made the changes to the given CSS file and implemented the changes to source code used.
 
+### HTML Code:
+
+[[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Web_ICP2/Source/Question2Part1Code.PNG]]
+
+[[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Web_ICP2/Source/Question2Part2Code.PNG]]
+
+### CSS Code:
+
+[[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Web_ICP2/Source/Question2CSSCode.PNG]]
+
+
+### Output:
 
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Web_ICP2/Documentation/Output2.PNG]]
 
@@ -31,7 +61,17 @@ Created HTML file with div elements for each row and also used div to each eleme
 
 Created CSS file, with given properties like setting the element borders to height and width to 70*70 and used different colors to each div element.
 
+### HTML Code:
 
+[[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Web_ICP2/Source/Question3Code.PNG]]
+
+### CSS Code:
+
+[[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Web_ICP2/Source/Question3CSSCodePart1.PNG]]
+
+[[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Web_ICP2/Source/Question3CSSCodePart1.PNG]]
+
+### Output:
 
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Web_ICP2/Documentation/Output3.PNG]]
 
