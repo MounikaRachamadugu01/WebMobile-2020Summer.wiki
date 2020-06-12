@@ -3,7 +3,8 @@
 ## Below are the tasks done as part of ICP2:
 
 ### Implementing HTML task, creating index.html file and adding necessary html elements.
-In Webstorm IDE Created index.html page, summarized on topic of Software Development Life Cycle
+In Webstorm IDE Created index.html page, summarized on topic of Software Development Life Cycle.
+Used header elements to highlight the headings, paragraph elements to describe more information, used ordered lists on the SDLC phases, used unordered lists on each phase task description, anchor tags to redirect to more information on SDLC, used image property to display the cycles of SDLC image and made it as a clickable image, used iframe and embedded the video to html page with including all features of play, pause etc, used span elements and footer element at the end of the page.
 
 
 
@@ -17,6 +18,7 @@ Copied notification image and a person image to the Project Source Code folder a
 To develop recently visited pages as we see in real time google page, used images related to the anchor tags used and implemented the flex displays to develop the given functionality.
 
 Also made the changes to the given CSS file and implemented the changes to source code used.
+[[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Web_ICP2/Documentation/Output2.PNG]]
 
 
 
@@ -28,6 +30,9 @@ Created HTML file with div elements for each row and also used div to each eleme
 
 Created CSS file, with given properties like setting the element borders to height and width to 70*70 and used different colors to each div element.
 
+
+
+[[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Web_ICP2/Documentation/Output3.PNG]]
 
 
 
