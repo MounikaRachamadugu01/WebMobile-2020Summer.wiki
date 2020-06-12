@@ -18,8 +18,9 @@ Copied notification image and a person image to the Project Source Code folder a
 To develop recently visited pages as we see in real time google page, used images related to the anchor tags used and implemented the flex displays to develop the given functionality.
 
 Also made the changes to the given CSS file and implemented the changes to source code used.
-[[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Web_ICP2/Documentation/Output2.PNG]]
 
+
+[[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Web_ICP2/Documentation/Output2.PNG]]
 
 
 
