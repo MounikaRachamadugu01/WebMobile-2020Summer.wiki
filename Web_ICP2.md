@@ -57,9 +57,9 @@ Also made the changes to the given CSS file and implemented the changes to sourc
 
 ### Implementing grid task, Creating cubed size color grid using HTML and CSS elements.
 
-Created HTML file with div elements for each row and also used div to each element in the row similarly implemented the next two rows by using flex display.
+Created HTML file with div elements for each row and also used span to each element in the row similarly implemented the next two rows by using flex display.
 
-Created CSS file, with given properties like setting the element borders to height and width to 70*70 and used different colors to each div element.
+Created CSS file, with given properties like setting the element borders to height and width to 70*70 and used different colors to each span element in the div.
 
 ### HTML Code:
 
