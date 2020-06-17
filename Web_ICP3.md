@@ -2,7 +2,7 @@
 
 ## Below are the tasks completed as part of Web ICP3:
 
-### Task1: Build a game of Rock Paper Scissors game
+### Task1: Build a game of Rock Paper Scissors.
 
 ### Implementation:  
 
