@@ -43,7 +43,7 @@ User scores and computer scores are updated based on the user win, user loss and
 
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Web_ICP3/Documentation/Question1_Outputlose.PNG]]
 
-[[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Web_ICP3/Documentation/Question2_Outputdraw.PNG]]
+[[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Web_ICP3/Documentation/Question1_Outputdraw.PNG]]
 
 
 
