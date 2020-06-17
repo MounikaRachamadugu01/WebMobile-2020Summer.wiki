@@ -23,16 +23,14 @@ User scores and computer scores are updated based on the user win, user loss and
 
 ### Code links:
 
-### HTML Code:
 
 [Question1 HTML Code](https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Web_ICP3/Source/Question1.html)
 
 
-### CSS Code:
 
 [Question 1 CSS Code](https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Web_ICP3/Source/Question1.css)
 
-### Java Script Code:
+
 [Question 1 JS Code](https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Web_ICP3/Source/Question1.js)
 
 ### Output:
@@ -55,11 +53,9 @@ Included source code from RWD task of ICP3 folder and made necessary changes to 
 
 ### Code links:
 
-### HTML Code:
 
 [Question 2 HTML Code](https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Web_ICP3/Source/Question2.html)
 
-### CSS Code:
 
 [Question 2 CSS Code](https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Web_ICP3/Source/Question2.css)
 
