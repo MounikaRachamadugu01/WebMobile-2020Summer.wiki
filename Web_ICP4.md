@@ -10,6 +10,10 @@
 
 ### Implementation:
 
+In this task, HTML and CSS files are used from the already given source code from Web Lesson4, implementation of Javascript is done.
+
+In the javascript, functions Update and Undo are defined. In Update function, when mouse is hovered on a image that particular image is displayed in the empty text division and in undo function, when mouse is removed from the image, original empty text division is displayed 
+
 
 ### Find Code Links below:
 
@@ -30,9 +34,14 @@
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Web_ICP4/Documentation/Output_Images/Question1/Hover_Output4.PNG]]
 
 
-### Task2: Github User Finder App
+### Task2: Github User Finder Application using Github API
 
 ### Implementation:
+
+In this task, used the existing HTML and CSS code and made few changes to them. Implemented Javascript to hit the Github API and retrieved the necessary user details.
+
+To retrieve the data, making a call to Github API using XMLHTTPrequest class is done.
+Here, if the username is found , details of the user are displayed or if the user is not found no such profile message is displayed.
 
 
 ### Find Code Links below:
