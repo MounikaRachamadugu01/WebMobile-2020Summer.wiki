@@ -1,12 +1,23 @@
 # Welcome to the WebMobile-2020Summer Web ICP4 wiki by:
-### Mounika Rachamadugu
-### Class ID:30
 
+ _Mounika Rachamadugu_
 
+ _Student ID: 16297401_
+
+ _Class ID: 30_
+
+### Software Requirements:
+
+**IDE:** _WebStorm_
+
+**Version Control:** _Github_
+
+### Lesson Overview: 
+ _Learning about object-oriented JavaScript along with jQuery and how to access APIs using jQuery_
 
 ## Below are the tasks done as part of ICP4:
 
-### Task1: Hover Image Task
+### Task 1: Hover Image Task
 
 ### Implementation:
 
@@ -34,7 +45,7 @@ In the javascript, functions Update and Undo are defined. In Update function, wh
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Web_ICP4/Documentation/Output_Images/Question1/Hover_Output4.PNG]]
 
 
-### Task2: Github User Finder Application using Github API
+### Task 2: Github User Finder Application using Github API
 
 ### Implementation:
 
