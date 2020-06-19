@@ -41,13 +41,6 @@ In the javascript, functions Update and Undo are defined. In Update function, wh
 
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Web_ICP4/Documentation/InputCode_Images/Question1/hover_js.PNG]]
 
-### Find Code Links below:
-
-[Hover Task HTML Code](https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Web_ICP4/Source/Question1/hover.html)
-
-[Hover Task CSS Code](https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Web_ICP4/Source/Question1/hover.css)
-
-[Hover Task JS Code](https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Web_ICP4/Source/Question1/hover.js)
 
 ### Output Images:
 
@@ -91,13 +84,6 @@ Here, if the username is found , details of the user are displayed or if the use
 
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Web_ICP4/Documentation/InputCode_Images/Question2/git_js3.PNG]]
 
-### Find Code Links below:
-
-[GitUserFinder HTML Code](https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Web_ICP4/Source/Question2/index.html)
-
-[GitUserFinder CSS Code](https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Web_ICP4/Source/Question2/style.css)
-
-[GitUserFinder JS Code](https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Web_ICP4/Source/Question2/script.js)
 
 ### Output Images:
 
@@ -107,7 +93,9 @@ Here, if the username is found , details of the user are displayed or if the use
 
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Web_ICP4/Documentation/Output_Images/Question2/GitUser_Image3.PNG]]
 
-### [Click here for the Video](https://www.loom.com/share/4ef65da6fbf2408d906098d14c7f792a)
+### [Click here for link to this ICP Source Code](https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/tree/master/Web_ICP4/Source)
+
+### [Click here for link to this ICP Video](https://www.loom.com/share/4ef65da6fbf2408d906098d14c7f792a)
 
 
 
