@@ -1,4 +1,4 @@
-# Welcome to the WebMobile-2020Summer Web_ICP4 wiki by:
+# Welcome to the WebMobile-2020Summer Web ICP4 wiki by:
 ### Mounika Rachamadugu
 ### Class ID:30
 
