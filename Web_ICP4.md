@@ -24,7 +24,22 @@
 In this task, HTML and CSS files are used from the already given source code from Web Lesson4, implementation of Javascript is done.
 
 In the javascript, functions Update and Undo are defined. In Update function, when mouse is hovered on a image that particular image is displayed in the empty text division and in undo function, when mouse is removed from the image, original empty text division is displayed 
+ 
+### HTML Code:
 
+[[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Web_ICP4/Documentation/InputCode_Images/Question1/hover_html1.PNG]]
+
+[[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Web_ICP4/Documentation/InputCode_Images/Question1/hover_html2.PNG]]
+
+### CSS Code:
+
+[[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Web_ICP4/Documentation/InputCode_Images/Question1/hover_css1.PNG]]
+
+[[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Web_ICP4/Documentation/InputCode_Images/Question1/hover_css2.PNG]]
+
+### JS Code:
+
+[[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Web_ICP4/Documentation/InputCode_Images/Question1/hover_js.PNG]]
 
 ### Find Code Links below:
 
@@ -54,6 +69,27 @@ In this task, used the existing HTML and CSS code and made few changes to them. 
 To retrieve the data, making a call to Github API using XMLHTTPrequest class is done.
 Here, if the username is found , details of the user are displayed or if the user is not found no such profile message is displayed.
 
+### HTML Code:
+
+[[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Web_ICP4/Documentation/InputCode_Images/Question2/git_html1.PNG]]
+
+[[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Web_ICP4/Documentation/InputCode_Images/Question2/git_html2.PNG]]
+
+### CSS Code:
+
+[[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Web_ICP4/Documentation/InputCode_Images/Question2/git_css1.PNG]]
+
+[[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Web_ICP4/Documentation/InputCode_Images/Question2/git_css2.PNG]]
+
+[[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Web_ICP4/Documentation/InputCode_Images/Question2/git_css3.PNG]]
+
+### JS code
+
+[[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Web_ICP4/Documentation/InputCode_Images/Question2/git_js1.PNG]]
+
+[[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Web_ICP4/Documentation/InputCode_Images/Question2/git_js2.PNG]]
+
+[[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Web_ICP4/Documentation/InputCode_Images/Question2/git_js3.PNG]]
 
 ### Find Code Links below:
 
