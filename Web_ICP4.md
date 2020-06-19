@@ -57,7 +57,7 @@ In the javascript, functions Update and Undo are defined. In Update function, wh
 
 ### Implementation:
 
-In this task, used the existing HTML and CSS code and made few changes to them. Implementation of Javascript is done.
+In this task, used the existing HTML and CSS code from Web Lesson4 and made few changes to them. Implementation of Javascript is done.
 
 To retrieve the github userdata, making a call to Github API using XMLHTTPrequest class properties.
 Here, if the entered username is found , details of the user are displayed or if the user is not found no such profile message is displayed.
