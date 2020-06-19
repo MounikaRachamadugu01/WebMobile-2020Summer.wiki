@@ -23,7 +23,7 @@
 
 In this task, HTML and CSS files are used from the already given source code from Web Lesson4, implementation of Javascript is done.
 
-In the javascript, functions Update and Undo are defined. In Update function, when mouse is hovered on a image that particular image is displayed in the empty text division and in undo function, when mouse is removed from the image, original empty text division is displayed 
+In the javascript, functions Update and Undo are defined. In Update function, when mouse is hovered on a image that particular image is displayed in the empty division and in undo function, when mouse is removed from the image, original empty division is displayed 
  
 ### HTML Code:
 
