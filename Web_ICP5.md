@@ -31,9 +31,15 @@ Implement the functionality to Add task to the table list and Delete the task fr
 
 ### Output:
 
+#### Initially or  when no tasks are available below is the image:
+
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Web_ICP5/Documentation/Output_Images/todolist_part1.PNG]]
 
+#### When tasks are added below is the image:
+
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Web_ICP5/Documentation/Output_Images/todolist_part2.PNG]]
+
+#### From above image if a task is deleted below is the image
 
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Web_ICP5/Documentation/Output_Images/todolist_part3.PNG]]
 
@@ -51,6 +57,7 @@ Implement the functionality to display the count down timer in .ts file.
 ### [Click here for Source Code of the task](https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/tree/master/Web_ICP5/Source/countdowntimer)
 
 ### Output:
+
 
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Web_ICP5/Documentation/Output_Images/countdowntimer_part1.PNG]]
 
