@@ -21,7 +21,7 @@
 
 ### Implementation:
 
-Creating Angular project, add the html elements to enter new task , submit the task and table to display the added tasks using .html and apply styling in .css.
+Create Angular project, add the html elements to enter new task , submit the task and table to display the added tasks using .html and apply styling in .css.
 
 
 Implement the functionality to Add task to the table list and Delete the task from the table list in .ts file.
@@ -43,7 +43,7 @@ Implement the functionality to Add task to the table list and Delete the task fr
 
 ### Implementation:
 
-Creating Angular project, then create elements to add name of the event and date of the event and to display details of the event in .html file and apply styling in .css file.
+Create Angular project, then create elements to add name of the event and date of the event and to display details of the event in .html file and apply styling in .css file.
 
 
 Implement the functionality to display the count down timer in .ts file.
