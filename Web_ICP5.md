@@ -12,6 +12,8 @@
 
 **Version Control:** _Github_
 
+**Framework:** _Angular_
+
 ### Lesson Overview: 
  _Basics of Angular and usage of its elements_
 
