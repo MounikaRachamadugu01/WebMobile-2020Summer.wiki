@@ -39,7 +39,7 @@ Implement the functionality to Add task to the table list and Delete the task fr
 
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Web_ICP5/Documentation/Output_Images/todolist_part2.PNG]]
 
-#### From above image if a task is deleted below is the image
+#### From above image, if a task is deleted below is the image
 
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Web_ICP5/Documentation/Output_Images/todolist_part3.PNG]]
 
