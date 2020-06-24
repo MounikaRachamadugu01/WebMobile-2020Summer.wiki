@@ -29,7 +29,20 @@ Create Angular project, add the html elements to enter new task , submit the tas
 Implement the functionality to Add task to the table list and Delete the task from the table list in .ts file.
 
 
-### [Click here for the task Video ](https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/tree/master/Web_ICP5/Source/todolistapp)
+### HTML Code:
+
+[[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Web_ICP5/Documentation/InputCode_Images/todolist_html.PNG]]
+
+### CSS Code:
+
+[[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Web_ICP5/Documentation/InputCode_Images/todolist_css.PNG]]
+
+### TS Code:
+
+[[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Web_ICP5/Documentation/InputCode_Images/todolist_ts.PNG]]
+
+
+### [Click here for Source Code of the task ](https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/tree/master/Web_ICP5/Source/todolistapp)
 
 ### Output:
 
@@ -53,8 +66,19 @@ Implement the functionality to Add task to the table list and Delete the task fr
 
 Create Angular project, then create elements to add name of the event and date of the event and to display details of the event in .html file and apply styling in .css file.
 
-
 Implement the functionality to display the count down timer in .ts file.
+
+### HTML Code:
+
+[[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Web_ICP5/Documentation/InputCode_Images/countdowntimer_html.PNG]]
+
+### CSS Code:
+
+[[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Web_ICP5/Documentation/InputCode_Images/countdowntimer_css.PNG]]
+
+### TS Code:
+
+[[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Web_ICP5/Documentation/InputCode_Images/countdowntimer_ts.PNG]]
 
 ### [Click here for Source Code of the task](https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/tree/master/Web_ICP5/Source/countdowntimer)
 
