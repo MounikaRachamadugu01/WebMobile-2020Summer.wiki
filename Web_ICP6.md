@@ -20,7 +20,7 @@
 
 ## Task:
 
-Creating an application in Angular which displays recipes (using EDAMAM API) and also displays nearby restaurants (Using Foursquare API) in a single Application. 
+Creating an application in Angular which displays recipes (using EDAMAM API) and also displays nearby restaurants (using Foursquare API) in a single Application. 
 
 ## Implementation: 
 
@@ -32,12 +32,12 @@ Home Component is the start page of the app which contains a text box and submit
 
 Header Component has the heading text for the app,  router links for home, search-recipe and contact-us components. This is the visible at top of the web page.
 
-Search-Recipe Component is the primary component of this app, which calls the EDAMAM API to find the recipes against the entered recipe and also Foursquare API to find the nearby restaurants. 
+Search-Recipe Component is the primary component of this app, which calls the EDAMAM API to find the recipes information against the entered recipe and also Foursquare API to find the nearby restaurants for the entered location. 
 
 Contact-Us Component has the details of the person to be contacted in the labels.
 
 
-Code:
+## Code:
 
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Web_ICP6/Documentation/InputCode_Images/homehtml.PNG]]
 
