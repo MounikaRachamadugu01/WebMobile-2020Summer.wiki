@@ -60,17 +60,18 @@ Contact-Us Component has the details of the person to be contacted in the labels
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Web_ICP6/Documentation/InputCode_Images/ContactUsCSS.PNG]]
 
 
-Output: 
+## Output: 
 
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Web_ICP6/Documentation/Output_Images/Home.PNG]]
-
-[[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Web_ICP6/Documentation/Output_Images/ContactUs.PNG]]
 
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Web_ICP6/Documentation/Output_Images/Search.PNG]]
 
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Web_ICP6/Documentation/Output_Images/Search1.PNG]]
 
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Web_ICP6/Documentation/Output_Images/Maps.PNG]]
+
+[[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Web_ICP6/Documentation/Output_Images/ContactUs.PNG]]
+
 
 
 ### [Click here for ICP Source Code](https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/tree/master/Web_ICP6/Source/mashup)
