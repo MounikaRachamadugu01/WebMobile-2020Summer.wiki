@@ -1,4 +1,4 @@
-# Welcome to the WebMobile-2020Summer Web ICP5 wiki by:
+# Welcome to the WebMobile-2020Summer Web ICP6 wiki by:
 
  _Mounika Rachamadugu_
 
