@@ -18,9 +18,24 @@
 
 #### Routers, Services, HTTP and RESTful APIs in Angular
 
-## Task : 
+## Task:
 
-## Implementation:
+Creating an application in Angular which displays recipes (using EDAMAM API) and also displays nearby restaurants (Using Foursquare API) in a single Application. 
+
+## Implementation: 
+
+First, Creating developer accounts in EDAMAM and Fourssquare website. After this account creation, create application in each of this web site to get secret ID and Key to use in our application. 
+
+As part of this task, created 4 components : Home, Header, Search-Recipe and Contact-Us components.
+
+Home Component is the start page of the app which contains a text box and submit button to subscribe.
+
+Header Component has the heading text for the app,  router links for home, search-recipe and contact-us components. This is the visible at top of the web page.
+
+Search-Recipe Component is the primary component of this app, which calls the EDAMAM API to find the recipes against the entered recipe and also Foursquare API to find the nearby restaurants. 
+
+Contact-Us Component has the details of the person to be contacted in the labels.
+
 
 Code:
 
@@ -30,7 +45,7 @@ Code:
 
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Web_ICP6/Documentation/InputCode_Images/headerhtml.PNG]]
 
-[[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Web_ICP6/Documentation/InputCode_Images/homets.PNG]]
+[[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Web_ICP6/Documentation/InputCode_Images/headerts.PNG]]
 
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Web_ICP6/Documentation/InputCode_Images/homehtml.PNG]]
 
