@@ -36,6 +36,7 @@ Search-Recipe Component is the primary component of this app, which calls the ED
 
 Contact-Us Component has the details of the person to be contacted in the labels.
 
+All this application components should be imported in the Routing Module and App Routes should defined for them to use for navigation in our application.
 
 ## Code:
 
