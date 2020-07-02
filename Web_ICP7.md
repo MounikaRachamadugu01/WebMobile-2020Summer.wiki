@@ -111,6 +111,8 @@ All this components consume respective http methods get, get by id, put, post an
 
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Web_ICP7/Documentation/Output_Images/bookdetails.PNG]]
 
+Deleted book with title Book1 from this page and below is the home page change with no Book1 in the list
+
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Web_ICP7/Documentation/Output_Images/homeafterdelete.PNG]]
 
 #### Book Edit Component:
@@ -126,6 +128,8 @@ All this components consume respective http methods get, get by id, put, post an
 ##### Output:
 
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Web_ICP7/Documentation/Output_Images/updateform.PNG]]
+
+Updated ISBN number for book with title Book123 and below is the home page with the updated field for the corresponding book.
 
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Web_ICP7/Documentation/Output_Images/homeafterupdate.PNG]]
 
