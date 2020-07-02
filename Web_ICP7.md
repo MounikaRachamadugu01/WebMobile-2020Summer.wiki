@@ -41,7 +41,7 @@ Schema : Define Data model schema using Mongoose package
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Web_ICP7/Documentation/InputCode_Images/schemajs.PNG]]
 
 
-API Service : Here we define the HTTP GET, PUT, POST and DELETE functionality for the respective components to consume the services. 
+API Service : Here, we define the HTTP GET, PUT, POST and DELETE functionality for the respective components to consume the services. 
 
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Web_ICP7/Documentation/InputCode_Images/apiservicets.PNG]]
 
@@ -53,6 +53,17 @@ Command Prompt Execution : Below image shows the execution of the application.
 
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Web_ICP7/Documentation/InputCode_Images/cmdnpmrunstart.PNG]]
 
+### Components created: 
+
+As part of the project Library Management system, We should be able to add, edit, delete and view books.
+For this to be implemented, created 4 Components Book Component, Book Create Component, Book Details Component, and Book Edit Component.
+
+In Book Component, this contains a home page with button to add book and display list of books added.
+In Book Create Component, the add button clicked from book component will re-direct to create form where all the details of the book can be filled and saved. 
+In Book Details Component, the details of the individual book is displayed when we click on the corresponding book from List of Books in Book Component and also recently created book will also be redirected to this page. Here Delete functionality is also implemented that is when we click on the delete button in the page , book will be deleted and the list of books will be updated.
+In Book Edit Component, a update form is displayed for the corresponding book clicked from the list of books in book component and here when any object is updated it is reflected in the list of books.
+
+All this components consume respective http methods get, get by id, put, post and delete defined the in the app.service.ts file and display corresponding output in the user interface.
 
 #### Book Component:
 
