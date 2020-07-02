@@ -18,7 +18,7 @@
 
 ### Lesson Overview: 
 
-   MongoDB, Express.js, Node.jsand MEAN stack
+   MongoDB, Express.js, Node.js and MEAN stack
 
 ### Task: 
 
@@ -115,8 +115,7 @@ cmdrun:
 
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Web_ICP7/Documentation/Output_Images/updateform.PNG]]
 
-[[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Web_ICP7/Documentation/Output_Images/homeafterdelete.PNG]]
-
+[[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Web_ICP7/Documentation/Output_Images/homeafterupdate.PNG]]
 
 
 
