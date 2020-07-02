@@ -26,29 +26,30 @@
 
 ### Implementation:
 
-appjs:
+DB Connection: Set up MongoDB Database connection in the project to access MongoDB database using MongoDB package.
 
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Web_ICP7/Documentation/InputCode_Images/appjs.PNG]]
 
 
-routejs:
+Routes : Create RESTful APIs with Express js Routes in the Project.
 
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Web_ICP7/Documentation/InputCode_Images/routejs.PNG]]
 
-schemajs:
+
+Schema : Define Data model schema using Mongoose package
 
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Web_ICP7/Documentation/InputCode_Images/schemajs.PNG]]
 
 
-apiservicets:
+API Service : Here we define the HTTP GET, PUT, POST and DELETE functionality for the respective components to consume the services. 
 
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Web_ICP7/Documentation/InputCode_Images/apiservicets.PNG]]
 
-appmodulets:
+App Module TS: Import all the necassary components to use in the project in app.module.ts file
 
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Web_ICP7/Documentation/InputCode_Images/appmodulets.PNG]]
 
-cmdrun:
+Command Prompt Execution : Below image shows the execution of the application.
 
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Web_ICP7/Documentation/InputCode_Images/cmdnpmrunstart.PNG]]
 
