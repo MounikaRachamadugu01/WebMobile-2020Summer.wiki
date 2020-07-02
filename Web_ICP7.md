@@ -26,6 +26,33 @@
 
 ### Implementation:
 
+appjs:
+
+[[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Web_ICP7/Documentation/InputCode_Images/appjs.PNG]]
+
+
+routejs:
+
+[[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Web_ICP7/Documentation/InputCode_Images/routejs.PNG]]
+
+schemajs:
+
+[[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Web_ICP7/Documentation/InputCode_Images/schemajs.PNG]]
+
+
+apiservicets:
+
+[[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Web_ICP7/Documentation/InputCode_Images/apiservicets.PNG]]
+
+appmodulets:
+
+[[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Web_ICP7/Documentation/InputCode_Images/appmodulets.PNG]]
+
+cmdrun:
+
+[[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Web_ICP7/Documentation/InputCode_Images/cmdnpmrunstart.PNG]]
+
+
 #### Book Component:
 
 ##### Code:
@@ -88,11 +115,7 @@
 
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Web_ICP7/Documentation/Output_Images/updateform.PNG]]
 
-
-
-
-
-
+[[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Web_ICP7/Documentation/Output_Images/homeafterdelete.PNG]]
 
 
 
