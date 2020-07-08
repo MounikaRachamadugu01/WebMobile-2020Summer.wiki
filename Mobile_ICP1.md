@@ -52,11 +52,12 @@ In home activity java, declared object to accept logout element id and a method 
 
 ##### Home Activity:
 
-[[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP1/Documentation/InputCode_Images/home.PNG]]
 
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP1/Documentation/InputCode_Images/home1xml.PNG]]
 
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP1/Documentation/InputCode_Images/home2xml.PNG]]
+
+[[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP1/Documentation/InputCode_Images/home.PNG]]
 
 
 
