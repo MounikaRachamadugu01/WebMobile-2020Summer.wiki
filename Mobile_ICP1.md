@@ -26,6 +26,8 @@ Create a basic Login Application in Android
 
 ### Code:
 
+#### Main Activity:
+
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP1/Documentation/InputCode_Images/main1xml.PNG]]
 
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP1/Documentation/InputCode_Images/main2xml.PNG]]
@@ -38,12 +40,13 @@ Create a basic Login Application in Android
 
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP1/Documentation/InputCode_Images/main2.PNG]]
 
+#### Home Activity:
+
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP1/Documentation/InputCode_Images/home.PNG]]
 
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP1/Documentation/InputCode_Images/home1xml.PNG]]
 
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP1/Documentation/InputCode_Images/home2xml.PNG]]
-
 
 
 
@@ -53,9 +56,9 @@ Login Page:
 
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP1/Documentation/Output_Images/main.PNG]]
 
-Login Page with entered User Name and Password:
+Login Page with entered valid User Name and Password:
 
-https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP1/Documentation/Output_Images/main1.PNG
+[[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP1/Documentation/Output_Images/main1.PNG]]
 
 When valid credentials are entered redirect to Home Page:
 
