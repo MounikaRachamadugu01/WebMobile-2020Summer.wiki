@@ -19,14 +19,24 @@ Basics of Android Application
 
 ### Task: 
 
-Create a basic Login Application in Android
+Create a basic Login Application in Android.
 
 ### Implementation:
+
+Creating a new project LoginApp in Android Studio.
+
+In Main Activity xml,  textview to display the login screen text, fields to enter User Name and Password, Login button and text view to display appropriate message are included.
+
+In Main Activity java, declared objects to accept each attribute ids and a function when login button is clicked with right credentials redirected to home page and if not appropriate error message displayed.
+
+In home activity xml,text view to display welcome, a image and a logout button are included.
+
+In home activity java, method is defined when logout button is clicked redirected to main or login page is made
 
 
 ### Code:
 
-#### Main Activity:
+##### Main Activity:
 
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP1/Documentation/InputCode_Images/main1xml.PNG]]
 
@@ -40,7 +50,7 @@ Create a basic Login Application in Android
 
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP1/Documentation/InputCode_Images/main2.PNG]]
 
-#### Home Activity:
+##### Home Activity:
 
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP1/Documentation/InputCode_Images/home.PNG]]
 
