@@ -27,11 +27,11 @@ Creating a new project LoginApp in Android Studio.
 
 In Main Activity xml,  textview to display the login screen text, fields to enter User Name and Password, Login button and text view to display appropriate message are included.
 
-In Main Activity java, declared objects to accept each attribute ids and a method when login button is clicked with right credentials redirected to home page and if not appropriate error message displayed.
+In Main Activity java, declared objects to accept each element ids and a method when login button clicked with right credentials redirected to home page and if not appropriate error message displayed.
 
 In home activity xml,text view to display welcome, a image and a logout button are included.
 
-In home activity java, method is defined when logout button is clicked redirected to main or login page is made
+In home activity java, declared object to accept logout element id and a method is defined for logout button clicked redirected to main or login page is made
 
 
 ### Code:
