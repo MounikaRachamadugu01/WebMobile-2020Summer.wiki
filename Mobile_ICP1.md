@@ -49,15 +49,25 @@ Create a basic Login Application in Android
 
 ### Output:
 
+Login Page:
+
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP1/Documentation/Output_Images/main.PNG]]
+
+Login Page with entered User Name and Password:
 
 https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP1/Documentation/Output_Images/main1.PNG
 
+When valid credentials are entered redirect to Home Page:
+
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP1/Documentation/Output_Images/home1.PNG]]
+
+When clicked on Logout button in Home Page redirect to login Page.
 
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP1/Documentation/Output_Images/main.PNG]]
 
-######[[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP1/Documentation/Output_Images/main2.PNG]]
+When wrong credentials are entered, below is the login page view
+
+[[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP1/Documentation/Output_Images/main2.PNG]]
 
 
 
