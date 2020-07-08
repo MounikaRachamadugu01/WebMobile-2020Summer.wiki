@@ -57,7 +57,7 @@ https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_
 
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP1/Documentation/Output_Images/main.PNG]]
 
-[[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP1/Documentation/Output_Images/main2.PNG]]
+######[[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP1/Documentation/Output_Images/main2.PNG]]
 
 
 
