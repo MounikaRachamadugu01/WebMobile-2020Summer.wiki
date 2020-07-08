@@ -15,19 +15,50 @@
 
 ### Lesson Overview: 
 
-    Basics of Android Application
+Basics of Android Application
 
 ### Task: 
 
-    Create a basic Login Application
+Create a basic Login Application in Android
 
 ### Implementation:
 
 
 ### Code:
 
+[[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP1/Documentation/InputCode_Images/main1xml.PNG]]
+
+[[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP1/Documentation/InputCode_Images/main2xml.PNG]]
+
+[[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP1/Documentation/InputCode_Images/main3xml.PNG]]
+
+[[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP1/Documentation/InputCode_Images/main4xml.PNG]]
+
+[[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP1/Documentation/InputCode_Images/main1.PNG]]
+
+[[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP1/Documentation/InputCode_Images/main2.PNG]]
+
+[[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP1/Documentation/InputCode_Images/home.PNG]]
+
+[[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP1/Documentation/InputCode_Images/home1xml.PNG]]
+
+[[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP1/Documentation/InputCode_Images/home2xml.PNG]]
+
+
+
 
 ### Output:
+
+[[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP1/Documentation/Output_Images/main.PNG]]
+
+https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP1/Documentation/Output_Images/main1.PNG
+
+[[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP1/Documentation/Output_Images/home1.PNG]]
+
+[[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP1/Documentation/Output_Images/main.PNG]]
+
+[[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP1/Documentation/Output_Images/main2.PNG]]
+
 
 
 ### [Click here for ICP Source Code](https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/tree/master/Mobile_ICP1/Source%20Code)
