@@ -24,11 +24,42 @@ Create a basic Pizza Order Application in Android.
 
 ### Implementation:
 
+As part of this task, created two components main activity and order summary activity.
 
-Code:
+In the main activity, details to enter user name and email, options to select the pizza toppings, number of pizzas, order and summary buttons are included.
+
+When order button is clicked, it will be redirect to gmail client and the order details are displayed to be sent to the corresponding user email.
+
+When summary button is clicked, it will be redirected to other component Order summary activity page.
+
+The order summary activity consists of details of the order with a button to go back to main activity page.
+
+To develop this app, used Android layout features and intent feature to switch between the pages. 
 
 
-Output:
+### Code:
+
+[[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP2/Documentation/InputCode_Images/mainxml.PNG]]
+
+[[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP2/Documentation/InputCode_Images/mainjava.PNG]]
+
+[[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP2/Documentation/InputCode_Images/orderxml.PNG]]
+
+[[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP2/Documentation/InputCode_Images/orderjava.PNG]]
+
+
+
+### Output:
+
+[[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP2/Documentation/Output_Images/main1.PNG]]
+
+[[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP2/Documentation/Output_Images/main2.PNG]]
+
+[[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP2/Documentation/Output_Images/email1.PNG]]
+
+[[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP2/Documentation/Output_Images/main2.PNG]]
+
+[[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP2/Documentation/Output_Images/summary.PNG]]
 
 
 #### [Click here for ICP Source Code](https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/tree/master/Mobile_ICP2/Source%20Code/MyPizza)
