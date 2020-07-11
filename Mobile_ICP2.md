@@ -51,23 +51,23 @@ To develop this app, used Android layout features and intent feature to switch b
 
 ### Output:
 
-##### main activity page
+### main activity page
 
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP2/Documentation/Output_Images/main1.PNG]]
 
-##### displaying email clients
+### displaying email clients
 
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP2/Documentation/Output_Images/main2.PNG]]
 
-#### when clicked on gmail, order details are displayed.
+### when clicked on gmail, order details are displayed.
 
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP2/Documentation/Output_Images/email1.PNG]]
 
-#### Sent email
+### Sent email
 
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP2/Documentation/Output_Images/email2.PNG]]
 
-#### Order Summary page
+### Order Summary page
 
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP2/Documentation/Output_Images/summary.PNG]]
 
