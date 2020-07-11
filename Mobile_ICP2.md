@@ -37,13 +37,23 @@ The order summary activity consists of details of the order with a button to go 
 To develop this app, used Android layout features and intent feature to switch between the pages. 
 
 
-### Code:
+### Code: 
+
+#### [Click here for Full Source Code files](https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/tree/master/Mobile_ICP2/Source%20Code/MyPizza)
+
+#### Main Activity xml file: 
 
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP2/Documentation/InputCode_Images/mainxml.PNG]]
 
+#### Main Activity java file:
+
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP2/Documentation/InputCode_Images/mainjava.PNG]]
 
+#### Order Summary Activity xml file:
+
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP2/Documentation/InputCode_Images/orderxml.PNG]]
+
+#### Order Summary Activity java file:
 
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP2/Documentation/InputCode_Images/orderjava.PNG]]
 
@@ -72,5 +82,4 @@ To develop this app, used Android layout features and intent feature to switch b
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP2/Documentation/Output_Images/summary.PNG]]
 
 
-#### [Click here for ICP Source Code](https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/tree/master/Mobile_ICP2/Source%20Code/MyPizza)
 #### [Click here for ICP Video ](https://www.loom.com/share/479f1a05288a437fa61972d7eb3332e0)
