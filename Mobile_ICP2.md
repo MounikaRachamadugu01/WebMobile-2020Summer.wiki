@@ -57,7 +57,7 @@ To develop this app, used Android layout features and intent feature to switch b
 
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP2/Documentation/Output_Images/email1.PNG]]
 
-[[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP2/Documentation/Output_Images/main2.PNG]]
+[[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP2/Documentation/Output_Images/email2.PNG]]
 
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP2/Documentation/Output_Images/summary.PNG]]
 
