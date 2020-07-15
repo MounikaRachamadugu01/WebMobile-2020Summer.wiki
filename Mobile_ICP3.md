@@ -25,7 +25,9 @@ Building an Earthquake Information App in Android.
 ### Implementation:
 
 The main activity should be a list of earthquakes.
+
 On clicking any item Earthquake, the user mustbe directed to the webpage of USGS which contains further information about the earthquake in the web browser. 
+
 Follow all the three TODO instructions in the QueryUtils.javafile and two more TODO instructions in the EarthquakeActivity.javafile and AndroidManifest.xmlto complete the functionality
 
 
@@ -39,9 +41,9 @@ Follow all the three TODO instructions in the QueryUtils.javafile and two more T
 
 ### Output:
 
-[[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/tree/master/Mobile_ICP3/Documentation/Output_Images/1.PNG]]
+[[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP3/Documentation/Output_Images/1.PNG]]
 
-[[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/tree/master/Mobile_ICP3/Documentation/Output_Images/2.PNG]]
+[[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP3/Documentation/Output_Images/2.PNG]]
 
 
 #### [Click here for ICP Source Code](https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/tree/master/Mobile_ICP3/SourceCode/EarthquakeApp)
