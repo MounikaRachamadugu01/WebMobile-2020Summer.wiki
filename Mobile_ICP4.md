@@ -21,7 +21,6 @@ To access the different components of the Android system such as the camera, loc
 
 Accessing Hardware Components in Android.
 
-
 #### Main Activity:
 
 #### Code:
@@ -29,7 +28,6 @@ Accessing Hardware Components in Android.
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP4/Documentation/InputCode_Images/mainxml.PNG]]
 
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP4/Documentation/InputCode_Images/mainjava.PNG]]
-
 
 #### Output:
 
@@ -43,7 +41,6 @@ Accessing Hardware Components in Android.
 
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP4/Documentation/InputCode_Images/locationjava.PNG]]
 
-
 #### Output:
 
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP4/Documentation/Output_Images/location.PNG]]
@@ -56,7 +53,6 @@ Accessing Hardware Components in Android.
 
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP4/Documentation/InputCode_Images/camerajava.PNG]]
 
-
 #### Output:
 
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP4/Documentation/Output_Images/cam1.PNG]]
@@ -66,7 +62,6 @@ Accessing Hardware Components in Android.
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP4/Documentation/Output_Images/cam3.PNG]]
 
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP4/Documentation/Output_Images/cam4.PNG]]
-
 
 #### Audio Recording Activity:
 
@@ -84,7 +79,6 @@ Accessing Hardware Components in Android.
 
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP4/Documentation/Output_Images/record3.PNG]]
 
-
 #### Storage Activity:
 
 #### Code:
@@ -100,7 +94,6 @@ Accessing Hardware Components in Android.
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP4/Documentation/Output_Images/store2.PNG]]
 
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP4/Documentation/Output_Images/store3.PNG]]
-
 
 #### [Click here for ICP Source Code](https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/tree/master/Mobile_ICP4/SourceCode/AndroidHardware)
 
