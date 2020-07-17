@@ -15,17 +15,92 @@
 
 ### Lesson Overview:
 
-Accesing Android hardware components.
-
+To access the different components of the Android system such as the camera, location, and sensors. These can be incorporated in any apps to add more features in addition to apps that are built entirely on these components.
 
 ## Task:
 
+Accessing Hardware Components in Android.
 
-#### Implementation:
+
+#### Main Activity:
 
 #### Code:
 
+[[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP4/Documentation/InputCode_Images/mainxml.PNG]]
+
+[[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP4/Documentation/InputCode_Images/mainjava.PNG]]
+
+
 #### Output:
+
+[[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP4/Documentation/Output_Images/main.PNG]]
+
+#### Location Activity:
+
+#### Code:
+
+[[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP4/Documentation/InputCode_Images/locationxml.PNG]]
+
+[[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP4/Documentation/InputCode_Images/locationjava.PNG]]
+
+
+#### Output:
+
+[[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP4/Documentation/Output_Images/location.PNG]]
+
+#### Camera Activity:
+
+#### Code:
+
+[[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP4/Documentation/InputCode_Images/cameraxml.PNG]]
+
+[[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP4/Documentation/InputCode_Images/camerajava.PNG
+
+
+#### Output:
+
+[[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP4/Documentation/Output_Images/cam1.PNG]]
+
+[[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP4/Documentation/Output_Images/cam2.PNG]]
+
+[[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP4/Documentation/Output_Images/cam3.PNG]]
+
+[[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP4/Documentation/Output_Images/cam4.PNG]]
+
+
+#### Audio Recording Activity:
+
+#### Code:
+
+[[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP4/Documentation/InputCode_Images/recordxml.PNG]]
+
+[[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP4/Documentation/InputCode_Images/recordjava.PNG
+
+#### Output:
+
+[[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP4/Documentation/Output_Images/record1.PNG]]
+
+[[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP4/Documentation/Output_Images/record2.PNG]]
+
+[[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP4/Documentation/Output_Images/record3.PNG]]
+
+
+#### Storage Activity:
+
+#### Code:
+
+[[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP4/Documentation/InputCode_Images/storagexml.PNG]]
+
+[[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP4/Documentation/InputCode_Images/storejava.PNG
+
+#### Output:
+
+[[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP4/Documentation/Output_Images/store1.PNG]]
+
+[[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP4/Documentation/Output_Images/store2.PNG]]
+
+[[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP4/Documentation/Output_Images/store3.PNG]]
+
 
 #### [Click here for ICP Source Code](https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/tree/master/Mobile_ICP4/SourceCode/AndroidHardware)
 
