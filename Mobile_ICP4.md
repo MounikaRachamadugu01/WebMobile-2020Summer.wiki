@@ -55,7 +55,7 @@ c. Reference: https://developers.google.com/maps/documentation/android-api/curre
 
 ##### Implementation:
 
-Modify the CameraActivityclass to capture the image
+Modify the CameraActivity class to capture the image
 
 ##### Code:
 
@@ -83,7 +83,7 @@ Modify the AudioRecordingActivity class to record and play the audio
 
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP4/Documentation/InputCode_Images/recordxml.PNG]]
 
-[[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP4/Documentation/InputCode_Images/recordjava.PNG
+[[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP4/Documentation/InputCode_Images/recordjava.PNG]]
 
 ##### Output:
 
