@@ -23,37 +23,47 @@ Accessing Hardware Components in Android.
 
 #### Main Activity:
 
-#### Code:
+##### Code:
 
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP4/Documentation/InputCode_Images/mainxml.PNG]]
 
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP4/Documentation/InputCode_Images/mainjava.PNG]]
 
-#### Output:
+##### Output:
 
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP4/Documentation/Output_Images/main.PNG]]
 
 #### Location Activity:
 
-#### Code:
+##### Implementation:
+
+a. Modify the LocationActivityclass to display user's current location with a marker on the map
+b. Hint: Use Location service and Geocoder classes to complete the 
+c. Reference: https://developers.google.com/maps/documentation/android-api/current-place-tutorial
+
+##### Code:
 
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP4/Documentation/InputCode_Images/locationxml.PNG]]
 
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP4/Documentation/InputCode_Images/locationjava.PNG]]
 
-#### Output:
+##### Output:
 
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP4/Documentation/Output_Images/location.PNG]]
 
 #### Camera Activity:
 
-#### Code:
+##### Implementation:
+
+Modify the CameraActivityclass to capture the image
+
+##### Code:
 
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP4/Documentation/InputCode_Images/cameraxml.PNG]]
 
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP4/Documentation/InputCode_Images/camerajava.PNG]]
 
-#### Output:
+##### Output:
 
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP4/Documentation/Output_Images/cam1.PNG]]
 
@@ -65,13 +75,17 @@ Accessing Hardware Components in Android.
 
 #### Audio Recording Activity:
 
-#### Code:
+##### Implementation:
+
+Modify the AudioRecordingActivity class to record and play the audio
+
+##### Code:
 
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP4/Documentation/InputCode_Images/recordxml.PNG]]
 
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP4/Documentation/InputCode_Images/recordjava.PNG
 
-#### Output:
+##### Output:
 
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP4/Documentation/Output_Images/record1.PNG]]
 
@@ -81,13 +95,17 @@ Accessing Hardware Components in Android.
 
 #### Storage Activity:
 
-#### Code:
+##### Implementation:
+
+Modify the StorageActivity class to store and display the stored text
+
+##### Code:
 
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP4/Documentation/InputCode_Images/storagexml.PNG]]
 
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP4/Documentation/InputCode_Images/storejava.PNG]]
 
-#### Output:
+##### Output:
 
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP4/Documentation/Output_Images/store1.PNG]]
 
