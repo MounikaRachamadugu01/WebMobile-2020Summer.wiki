@@ -54,7 +54,7 @@ Accessing Hardware Components in Android.
 
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP4/Documentation/InputCode_Images/cameraxml.PNG]]
 
-[[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP4/Documentation/InputCode_Images/camerajava.PNG
+[[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP4/Documentation/InputCode_Images/camerajava.PNG]]
 
 
 #### Output:
