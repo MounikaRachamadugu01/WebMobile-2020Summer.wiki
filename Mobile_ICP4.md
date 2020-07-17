@@ -12,7 +12,6 @@
 
 **Version Control:** _Github_
 
-
 ### Lesson Overview:
 
 To access the different components of the Android system such as the camera, location, and sensors. These can be incorporated in any apps to add more features in addition to apps that are built entirely on these components.
@@ -38,7 +37,9 @@ Accessing Hardware Components in Android.
 ##### Implementation:
 
 a. Modify the LocationActivityclass to display user's current location with a marker on the map
-b. Hint: Use Location service and Geocoder classes to complete the 
+
+b. Hint: Use Location service and Geocoder classes to complete 
+
 c. Reference: https://developers.google.com/maps/documentation/android-api/current-place-tutorial
 
 ##### Code:
