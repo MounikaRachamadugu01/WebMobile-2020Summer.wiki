@@ -44,13 +44,19 @@ SQLite:
 
 #### Output:
 
+###### Main Activity:
+
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP5/SQLite/Documentation/Output_Images/1.PNG]]
+
+###### Employer Activity:
 
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP5/SQLite/Documentation/Output_Images/2.PNG]]
 
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP5/SQLite/Documentation/Output_Images/3.PNG]]
 
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP5/SQLite/Documentation/Output_Images/4.PNG]]
+
+###### Employeee Activity:
 
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP5/SQLite/Documentation/Output_Images/5.PNG]]
 
@@ -95,23 +101,37 @@ OPTIONAL Work: As the app has google-services.jsonfrom another user having an un
 
 #### Output:
 
+###### Welcome Activity:
+
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP5/Firebase/Documentation/Output_Images/1.PNG]]
 
+###### SignUp Activity:
+
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP5/Firebase/Documentation/Output_Images/2.PNG]]
+
+###### FireBase app before signup:
 
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP5/Firebase/Documentation/Output_Images/firebase1.PNG]]
 
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP5/Firebase/Documentation/Output_Images/3.PNG]]
 
+###### FireBase app after signup:
+
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP5/Firebase/Documentation/Output_Images/firebase2.PNG]]
+
+###### Login Activity:
 
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP5/Firebase/Documentation/Output_Images/4.PNG]]
 
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP5/Firebase/Documentation/Output_Images/5.PNG]]
 
+###### Home Activity:
+
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP5/Firebase/Documentation/Output_Images/6.PNG]]
 
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP5/Firebase/Documentation/Output_Images/7.PNG]]
+
+###### Login Activity after logout:
 
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP5/Firebase/Documentation/Output_Images/8.PNG]]
 
