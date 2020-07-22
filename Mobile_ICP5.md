@@ -46,7 +46,12 @@ SQLite:
 
 ### Task2:
 
-Firebase:1.Open the use case 'Firebase'provided in source code and understand how the control flows from source code to UI2.Add ANY ONE OF THE following functionalities to the app:•Log out•Delete featureOPTIONAL Work:As the app has google-services.jsonfrom another user having an unpaid account, try to create one for yourself and update it with your console copy. Remember that for firebase package name at console UI and in your android project need to be the same and hence require extra effort.
+Firebase:
+1.Open the use case 'Firebase'provided in source code and understand how the control flows from source code to UI
+2. Add ANY ONE OF THE following functionalities to the app:
+    * Log out
+    * Delete feature
+OPTIONAL Work: As the app has google-services.jsonfrom another user having an unpaid account, try to create one for yourself and update it with your console copy. Remember that for firebase package name at console UI and in your android project need to be the same and hence require extra effort.
 
 ### Implementation:
 
