@@ -123,9 +123,9 @@ OPTIONAL Work: As the app has google-services.jsonfrom another user having an un
 
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP5/Firebase/Documentation/Output_Images/4.PNG]]
 
-[[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP5/Firebase/Documentation/Output_Images/5.PNG]]
-
 ###### Home Activity:
+
+[[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP5/Firebase/Documentation/Output_Images/5.PNG]]
 
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP5/Firebase/Documentation/Output_Images/6.PNG]]
 
@@ -134,7 +134,6 @@ OPTIONAL Work: As the app has google-services.jsonfrom another user having an un
 ###### Login Activity after logout:
 
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP5/Firebase/Documentation/Output_Images/8.PNG]]
-
 
 
 #### [Click here for ICP Video ](https://www.loom.com/share/4023629703e74a65b54edacf05984f6f)
