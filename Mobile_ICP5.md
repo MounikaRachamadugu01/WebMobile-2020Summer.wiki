@@ -18,9 +18,26 @@ SQLite and Firebases Databases
 
 ### Task1:
 
-#### Implementation:
+SQLite:
+1.Open the use case SQLite provided in the source code and understand how the control flows from source code to UI
+2.Add the following functionality to the app:
+•deleting employee or employer details
+•Updating employee details
+
+### Implementation:
+
+* Used the Source Code given.
+
+* In Employee Activity, in xml file added to button update and delete and in the corresponding java file implemented the update record and delete record functionality.
 
 #### Code:
+
+[[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP5/SQLite/Documentation/InputCode_Images/0.PNG]]
+
+[[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP5/SQLite/Documentation/InputCode_Images/1.PNG]]
+
+[[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP5/SQLite/Documentation/InputCode_Images/2.PNG]]
+
 
 ##### [Click here for the task Source Code](https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/tree/master/Mobile_ICP5/SQLite/SourceCode/SQLite)
 
@@ -28,9 +45,19 @@ SQLite and Firebases Databases
 
 ### Task2:
 
-#### Implementation:
+Firebase:1.Open the use case 'Firebase'provided in source code and understand how the control flows from source code to UI2.Add ANY ONE OF THE following functionalities to the app:•Log out•Delete featureOPTIONAL Work:As the app has google-services.jsonfrom another user having an unpaid account, try to create one for yourself and update it with your console copy. Remember that for firebase package name at console UI and in your android project need to be the same and hence require extra effort.
+
+### Implementation:
+
+* Used the Source Code given.
+* In Firebase website, Created a account, Project in it and for android application registered the app and then replaced the corresponding google services json file to app folder in the project.
+* In Home activity added a logout button and implemented logout functionality(redirection to the login page) in home activity java file.
 
 #### Code:
+
+[[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP5/Firebase/Documentation/InputCode_Images/homexml.PNG]]
+
+[[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP5/Firebase/Documentation/InputCode_Images/homejava.PNG]]
 
 ##### [Click here for the task Source Code](https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/tree/master/Mobile_ICP5/Firebase/SourceCode/Firebase)
 
