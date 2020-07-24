@@ -41,16 +41,29 @@ Create a Medical Assistant Application in the following steps.
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP6/Documentation/Screenshots/code3.PNG]]
 
 #### Outputs:
+
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP6/Documentation/Screenshots/output1.PNG]]
+
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP6/Documentation/Screenshots/output2.PNG]]
+
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP6/Documentation/Screenshots/output3.PNG]]
+
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP6/Documentation/Screenshots/output4.PNG]]
+
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP6/Documentation/Screenshots/output5.PNG]]
+
+[[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP6/Documentation/Screenshots/output56.PNG]]
+
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP6/Documentation/Screenshots/output6.PNG]]
+
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP6/Documentation/Screenshots/output7.PNG]]
+
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP6/Documentation/Screenshots/output8.PNG]]
+
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP6/Documentation/Screenshots/output9.PNG]]
+
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP6/Documentation/Screenshots/output10.PNG]]
+
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP6/Documentation/Screenshots/output11.PNG]]
 
 
