@@ -36,6 +36,7 @@ Create a Medical Assistant Application in the following steps.
 * In Main Activity java file, implemented the questions given as input voice to microphone, displayed the questions on the text view of the screen and received the corresponding answers from the microphone speaker(i.e. Medical Assistant)
 
 #### Code:
+
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP6/Documentation/Screenshots/code1.PNG]]
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP6/Documentation/Screenshots/code2.PNG]]
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP6/Documentation/Screenshots/code3.PNG]]
@@ -70,15 +71,27 @@ User response I'm not feeling good what should I do is displayed on the screen.
 
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP6/Documentation/Screenshots/output6.PNG]]
 
+Speaker says I can understand. Please tell your symptoms in short and User says What medicine shoud i take
+
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP6/Documentation/Screenshots/output7.PNG]]
+
+User response What medicine shoud i take is displayed on the screen
 
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP6/Documentation/Screenshots/output8.PNG]]
 
+ Speaker replies I think you have Fever. Please take this medicine and User says thank you 
+
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP6/Documentation/Screenshots/output9.PNG]]
+
+User response thank you is displayed on the screen.
 
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP6/Documentation/Screenshots/output10.PNG]]
 
+Speaker respons thank you too Monica Take care and user speaks what time is it.
+
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP6/Documentation/Screenshots/output11.PNG]]
+
+User question what time is it is displayed on the screen and speaker replies with current device time.
 
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP6/Documentation/Screenshots/output12.PNG]]
 
