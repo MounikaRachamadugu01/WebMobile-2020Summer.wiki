@@ -14,7 +14,7 @@
 
 ### Lesson Overview: 
 
-speech to text and text to speech applications.
+Speech to text and text to speech applications.
 
 
 ### Task:
