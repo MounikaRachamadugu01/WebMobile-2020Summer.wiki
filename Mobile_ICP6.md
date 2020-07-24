@@ -51,7 +51,7 @@ User speaking hello medical assistant.
 
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP6/Documentation/Screenshots/output2.PNG]]
 
-User sentence hello medical assistant is displayed on the screen.
+User response hello medical assistant is displayed on the screen.
 
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP6/Documentation/Screenshots/output3.PNG]]
 
