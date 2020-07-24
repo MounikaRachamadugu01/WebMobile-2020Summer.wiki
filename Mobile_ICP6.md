@@ -50,14 +50,23 @@ User speaking hello medical assistant.
 
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP6/Documentation/Screenshots/output2.PNG]]
 
+User sentence hello medical assistant is displayed on the screen.
 
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP6/Documentation/Screenshots/output3.PNG]]
 
+Then speacker asks what is your name and user speaks hi my name is monica.
+
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP6/Documentation/Screenshots/output4.PNG]]
+
+User response hi my name is monica is displayed on the screen.
 
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP6/Documentation/Screenshots/output5.PNG]]
 
+Speaker asks How are you today and user speaks I'm not feeling good what should I do.
+
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP6/Documentation/Screenshots/output56.PNG]]
+
+User response I'm not feeling good what should I do is displayed on the screen.
 
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP6/Documentation/Screenshots/output6.PNG]]
 
