@@ -1,4 +1,4 @@
-# Welcome to the WebMobile-2020Summer Mobile ICP5 wiki by:
+# Welcome to the WebMobile-2020Summer Mobile ICP6 wiki by:
 
  _Mounika Rachamadugu_
 
@@ -65,6 +65,8 @@ Create a Medical Assistant Application in the following steps.
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP6/Documentation/Screenshots/output10.PNG]]
 
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP6/Documentation/Screenshots/output11.PNG]]
+
+[[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP6/Documentation/Screenshots/output12.PNG]]
 
 
 ### [Click here for ICP Source Code](https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/tree/master/Mobile_ICP6/SourceCode/SpeechToText)
