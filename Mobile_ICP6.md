@@ -1,1 +1,61 @@
-hi
+# Welcome to the WebMobile-2020Summer Mobile ICP5 wiki by:
+
+ _Mounika Rachamadugu_
+
+ _Student ID: 16297401_
+
+ _Class ID: 30_
+
+### Software Requirements:
+
+**IDE:** _Android Studio_
+
+**Version Control:** _Github_
+
+### Lesson Overview: 
+
+speech to text and text to speech applications.
+
+
+### Task:
+
+Create a Medical Assistant Application in the following steps.
+
+* Use the layout given in second use case speech to text.
+* As soon as the app opens it should say hello
+* Then the user clicks on the mic button to say hello
+* Once the user said hello the app should speak “what is your name”
+* Then the user clicks on the mic button to say, “My name is” +
+* Extract the name of the user and then save it as editor level.
+* Also show the name on screen
+* When the user asks the questions, appropriate answers should be given.
+
+#### Implementation:
+
+* Used the source code given.
+* In Main Activity java file, implemented the questions given as input voice to microphone, displayed the questions on the text view of the screen and received the corresponding answers from the microphone speaker(i.e. Medical Assistant)
+
+#### Code:
+[[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP6/Documentation/Screenshots/code1.PNG]]
+[[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP6/Documentation/Screenshots/code2.PNG]]
+[[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP6/Documentation/Screenshots/code3.PNG]]
+
+#### Outputs:
+[[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP6/Documentation/Screenshots/output1.PNG]]
+[[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP6/Documentation/Screenshots/output2.PNG]]
+[[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP6/Documentation/Screenshots/output3.PNG]]
+[[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP6/Documentation/Screenshots/output4.PNG]]
+[[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP6/Documentation/Screenshots/output5.PNG]]
+[[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP6/Documentation/Screenshots/output6.PNG]]
+[[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP6/Documentation/Screenshots/output7.PNG]]
+[[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP6/Documentation/Screenshots/output8.PNG]]
+[[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP6/Documentation/Screenshots/output9.PNG]]
+[[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP6/Documentation/Screenshots/output10.PNG]]
+[[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP6/Documentation/Screenshots/output11.PNG]]
+
+
+### [Click here for ICP Source Code](https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/tree/master/Mobile_ICP6/SourceCode/SpeechToText)
+
+### [Click here for ICP Video ](https://www.loom.com/share/90b8bd1282694e92ad2fde8f0578eaec)
+
+
