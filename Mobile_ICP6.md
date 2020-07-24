@@ -87,7 +87,7 @@ User response thank you is displayed on the screen.
 
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP6/Documentation/Screenshots/output10.PNG]]
 
-Speaker respons thank you too Monica Take care and user speaks what time is it.
+Speaker response thank you too Monica Take care and user speaks what time is it.
 
 [[https://github.com/MounikaRachamadugu01/WebMobile-2020Summer/blob/master/Mobile_ICP6/Documentation/Screenshots/output11.PNG]]
 
