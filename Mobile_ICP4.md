@@ -118,5 +118,7 @@ Modify the StorageActivity class to store and display the stored text
 
 #### [Click here for ICP Video ](https://www.loom.com/share/269ff6488fb046af8085027de29477df)
 
+#### [Click here for ICP Video on Audio Component working](https://www.loom.com/share/d9382d0d2c9f40089fedbe26f0e02622)
+
 
 
